@@ -1,0 +1,13 @@
+/* Custom overrides (added after moving off Webflow) */
+
+/* "my role" arrow */
+.role-arrow{display:inline-block;width:.9em;height:.9em;vertical-align:-.05em;margin-left:.15em}
+
+/* Footer without the form: heading on top, three evenly spaced columns */
+.footer-content{display:flex;flex-direction:column}
+.footer-content .form-wrapper{margin-top:4rem;padding-right:0;width:100%}
+.footer-content .footer-links-cont{display:flex;justify-content:space-between;align-items:flex-start;gap:2rem;width:100%}
+@media screen and (max-width:767px){
+  .footer-content .form-wrapper{margin-top:2rem}
+  .footer-content .footer-links-cont{flex-wrap:wrap}
+}
